@@ -4,4 +4,4 @@ Default [GitHub Community Health Files](https://docs.github.com/en/communities/s
 
 ## Usage
 
-These files will automatically be included in each `EasyPost` repo unless one already exists in a repo (in which case, the local copy will take precidence). Changes made here will be reflected automatically across all projects.
+GitHub uses these files as the defaults for any `EasyPost` repo that doesn't have its own copy (if a repo has its own, the local copy takes precedence). Changes made here will be reflected automatically across all projects.

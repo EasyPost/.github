@@ -24,7 +24,7 @@ Contributing comes in many forms! We are incredibly grateful to anyone who can d
 
 ## Issues
 
-- If your issue is security related, please follow the [SECURITY guide](https://github.com/easypost/.github/SECURITY.md)
+- If your issue is security related, please follow the [SECURITY guide](SECURITY.md)
 - Before opening a new issue, check for existing issues that are related, including closed ones
 - Provide as much information as possible about the issue, including how to reproduce the problem and the expected behavior
 - Don't needlessly bump issues (eg: if there hasn’t been progress for more than a few weeks, feel free to reach back out)
@@ -35,10 +35,11 @@ Contributing comes in many forms! We are incredibly grateful to anyone who can d
 - Be as descriptive as possible in your PR description about why the changes are being made and what the changes contain
 - Pull Requests should be as small as possible
 - Don't make unrelated changes in your Pull Request
+- Contributions must be high quality and necessary; low-effort or unnecessary Pull Requests may be closed without review
 - Don't open a Pull Request if you don't plan to see it through. PRs submitted by individuals that cannot complete additional work to get a PR merged may be closed without completion
 - Adhere to the existing code style of the repo, even if it differs from your personal preference
 - When applicable, add tests that provide ample coverage of the logic added or changed
-- Pull Requests should come from branches and never the default `master` branch
+- Pull Requests should come from branches and never the repository's default branch (`master` or `main`)
 - Pull Requests must pass CI, including linting and testing
 - Pull Requests must go through code review before they can be merged to the main branch
 - Do not include "version bump" changes in the same PR as your code changes; these will be handled as a separate PR and releasing process
